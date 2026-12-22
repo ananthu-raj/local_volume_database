@@ -19,7 +19,8 @@ distance:
   distance_modulus_ep: 0.04
   ref_distance: Tully2009AJ....138..323T
 m_v:
-  apparent_magnitude_v: 6.54
+  apparent_magnitude_v: 8.18
+  ref_m_v: deVaucouleurs1991rc3..book.....D
 velocity:
   vlos_systemic: 308
   ref_vlos: Karachentsev2013AJ....145..101K

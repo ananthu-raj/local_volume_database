@@ -13,7 +13,7 @@ distance:
   distance_modulus: 27.49
   ref_distance: Anand2021AJ....162...80A
 m_v:
-  apparent_magnitude_v: 13.89
+  apparent_magnitude_v: 14.91
   ref_m_v: Karachentsev2013AJ....145..101K
 velocity:
   vlos_systemic: 620
