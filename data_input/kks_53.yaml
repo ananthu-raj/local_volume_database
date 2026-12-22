@@ -29,4 +29,5 @@ m_v:
 structure:
   ellipticity: 0.13
   ref_structure: Karachentsev2013AJ....145..101K
-  rhalf: 0.79
+  diameter_holmberg: 0.79
+  spatial_units: arcmin

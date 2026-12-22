@@ -34,7 +34,8 @@ metallicity_spectroscopic:
 structure:
   ellipticity: 0.6
   ref_structure: Karachentsev2013AJ....145..101K
-  rhalf: 2.45
+  diameter_holmberg: 2.45
+  spatial_units: arcmin
 velocity:
   ref_vlos: Karachentsev2015AN....336..707K
   vlos_systemic: 316.0

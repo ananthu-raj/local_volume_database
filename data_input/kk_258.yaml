@@ -27,7 +27,8 @@ name_discovery:
 structure:
   ellipticity: 0.5
   ref_structure: Karachentsev2004AJ....127.2031K
-  rhalf: 1.6
+  diameter_holmberg: 1.6
+  spatial_units: arcmin
 velocity:
   ref_vlos: Karachentsev2014MNRAS.443.1281K
   vlos_systemic: 92.0
