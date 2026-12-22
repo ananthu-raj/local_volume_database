@@ -16,9 +16,9 @@ name_discovery:
   - Javanmardi2016A&A...588A..89J
   name_lvg: N4594-DGSAT-3
 structure:
-  rhalf: 17.92
-  rhalf_em: 2.77
-  rhalf_ep: 2.77
+  rhalf: 14.77
+  rhalf_em: 2.28
+  rhalf_ep: 2.28
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C
@@ -29,7 +29,7 @@ distance:
   distance_measurement_method: sbf
   ref_distance: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 17.56
+  apparent_magnitude_v: 17.98
   apparent_magnitude_v_em: 0.26
   apparent_magnitude_v_ep: 0.26
   ref_m_v: Carlsten2022ApJ...933...47C

@@ -17,9 +17,9 @@ name_discovery:
   - Karachentseva1998A&AS..127..409K
   - Dreyer1910MmRAS..59..105D
 structure:
-  rhalf: 19.49
-  rhalf_em: 1.08
-  rhalf_ep: 1.08
+  rhalf: 17.77
+  rhalf_em: 0.98
+  rhalf_ep: 0.98
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C
@@ -30,7 +30,7 @@ distance:
   ref_distance: Karachentsev2018ApJ...858...62K
   distance_measurement_method: trgb
 m_v:
-  apparent_magnitude_v: 15.76
+  apparent_magnitude_v: 15.96
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C

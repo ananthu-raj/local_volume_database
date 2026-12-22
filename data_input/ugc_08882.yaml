@@ -19,14 +19,14 @@ distance:
   distance_modulus_ep: 0.13
   ref_distance: Carlsten2022ApJ...933...47C
 structure:
-  rhalf: 15.77
-  rhalf_em: 0.80
-  rhalf_ep: 0.80
+  rhalf: 16.87
+  rhalf_em: 0.85
+  rhalf_ep: 0.85
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 14.82
+  apparent_magnitude_v: 14.67
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C

@@ -20,7 +20,7 @@ name_discovery:
   - PGC 12586
   name_lvg: '[KK2000] 08'
 structure:
-  rhalf: 18.4
+  rhalf: 17.8
   rhalf_em: 1.0
   rhalf_ep: 1.0
   spatial_units: arcsec
@@ -33,7 +33,7 @@ distance:
   distance_measurement_method: sbf
   ref_distance: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 15.95
+  apparent_magnitude_v: 16.02
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C

@@ -14,9 +14,9 @@ name_discovery:
   - Karachentsev2022AJ....163..234K
   discovery_year: 2022
 structure:
-  rhalf: 10.39
-  rhalf_em: 1.60
-  rhalf_ep: 1.60
+  rhalf: 11.83
+  rhalf_em: 1.82
+  rhalf_ep: 1.82
   spatial_units: arcsec
   ref_structure: Carlsten2022ApJ...933...47C
 distance:
@@ -26,7 +26,7 @@ distance:
   distance_measurement_method: sbf
   ref_distance: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 20.69
+  apparent_magnitude_v: 20.40
   apparent_magnitude_v_em: 0.17
   apparent_magnitude_v_ep: 0.17
   ref_m_v: Carlsten2022ApJ...933...47C

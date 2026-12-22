@@ -18,7 +18,7 @@ name_discovery:
   - Ferguson1990AJ....100....1F
   - Karachentsev2004ARep...48..267K
 structure:
-  rhalf: 12.7
+  rhalf: 13.0
   rhalf_em: 0.8
   rhalf_ep: 0.8
   spatial_units: arcsec
@@ -31,7 +31,7 @@ distance:
   distance_measurement_method: sbf
   ref_distance: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 17.64
+  apparent_magnitude_v: 17.58
   apparent_magnitude_v_em: 0.1
   apparent_magnitude_v_ep: 0.1
   ref_m_v: Carlsten2022ApJ...933...47C

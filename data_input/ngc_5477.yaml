@@ -18,7 +18,7 @@ name_discovery:
   - Nilson1973ugcg.book.....N
   - Dreyer1888MmRAS..49....1D
 structure:
-  rhalf: 26.5
+  rhalf: 27.6
   rhalf_em: 1.3
   rhalf_ep: 1.3
   spatial_units: arcsec
@@ -30,7 +30,7 @@ distance:
   distance_modulus_ep: 0.13
   ref_distance: Tikhonov2015AstL...41..239T
 m_v:
-  apparent_magnitude_v: 13.78
+  apparent_magnitude_v: 13.70
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C

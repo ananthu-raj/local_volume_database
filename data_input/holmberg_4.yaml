@@ -16,9 +16,9 @@ name_discovery:
   - vandenBergh1959PDDO....2..147V
   - Nilson1973ugcg.book.....N
 structure:
-  rhalf: 70.3
-  rhalf_em: 3.4
-  rhalf_ep: 3.4
+  rhalf: 78.3
+  rhalf_em: 3.8
+  rhalf_ep: 3.8
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C
@@ -28,7 +28,7 @@ distance:
   distance_modulus_ep: 0.15
   ref_distance: Tikhonov2015AstL...41..239T
 m_v:
-  apparent_magnitude_v: 13.26
+  apparent_magnitude_v: 13.02
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C

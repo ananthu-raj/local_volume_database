@@ -18,7 +18,7 @@ name_discovery:
   - Ferguson1990AJ....100....1F
   - Karachentsev2004ARep...48..267K
 structure:
-  rhalf: 15.0
+  rhalf: 15.4
   rhalf_em: 0.9
   rhalf_ep: 0.9
   spatial_units: arcsec

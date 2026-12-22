@@ -15,13 +15,13 @@ name_discovery:
   ref_discovery:
   - Karachentseva1998A&AS..127..409K
 structure:
-  rhalf: 13.69
-  rhalf_em: 1.25
-  rhalf_ep: 1.25
+  rhalf: 13.88
+  rhalf_em: 1.27
+  rhalf_ep: 1.27
   spatial_units: arcsec
   ref_structure: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 17.97
+  apparent_magnitude_v: 17.94
   apparent_magnitude_v_em: 0.16
   apparent_magnitude_v_ep: 0.16
   ref_m_v: Carlsten2022ApJ...933...47C

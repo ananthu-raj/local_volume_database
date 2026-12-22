@@ -13,9 +13,9 @@ name_discovery:
   - Carlsten2020ApJ...891..144C
   discovery_year: 2019
 structure:
-  rhalf: 15.67
-  rhalf_em: 1.79
-  rhalf_ep: 1.79
+  rhalf: 12.55
+  rhalf_em: 1.44
+  rhalf_ep: 1.44
   spatial_units: arcsec
   ref_structure: Carlsten2022ApJ...933...47C
 distance:
@@ -25,7 +25,7 @@ distance:
   distance_measurement_method: sbf
   ref_distance: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 19.48
+  apparent_magnitude_v: 19.95
   apparent_magnitude_v_em: 0.26
   apparent_magnitude_v_ep: 0.26
   ref_m_v: Carlsten2022ApJ...933...47C

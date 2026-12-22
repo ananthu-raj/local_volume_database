@@ -15,14 +15,14 @@ name_discovery:
   ref_discovery:
   - Dreyer1910MmRAS..59..105D
 structure:
-  rhalf: 16.6
-  rhalf_em: 0.9
-  rhalf_ep: 0.9
+  rhalf: 18.7
+  rhalf_em: 1.0
+  rhalf_ep: 1.0
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 19.01
+  apparent_magnitude_v: 15.75
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C

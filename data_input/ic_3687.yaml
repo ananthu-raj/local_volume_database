@@ -18,9 +18,9 @@ name_discovery:
   - vandenBergh1959PDDO....2..147V
   - Dreyer1910MmRAS..59..105D
 structure:
-  rhalf: 49.5
-  rhalf_em: 2.4
-  rhalf_ep: 2.4
+  rhalf: 53.9
+  rhalf_em: 2.6
+  rhalf_ep: 2.6
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C
@@ -30,7 +30,7 @@ distance:
   distance_modulus_ep: 0.07
   ref_distance: Tully2009AJ....138..323T
 m_v:
-  apparent_magnitude_v: 13.30
+  apparent_magnitude_v: 13.12
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C

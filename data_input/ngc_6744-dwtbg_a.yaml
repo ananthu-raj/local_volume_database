@@ -12,9 +12,9 @@ name_discovery:
   - dw1905-6316
   name_lvg: NGC6744dwTBGa
 structure:
-  rhalf: 11.2
-  rhalf_em: 0.8
-  rhalf_ep: 0.8
+  rhalf: 9.5
+  rhalf_em: 0.7
+  rhalf_ep: 0.7
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C
@@ -25,7 +25,7 @@ distance:
   ref_distance: Carlsten2022ApJ...933...47C
   distance_measurement_method: sbf
 m_v:
-  apparent_magnitude_v: 17.69
+  apparent_magnitude_v: 18.04
   apparent_magnitude_v_em: 0.11
   apparent_magnitude_v_ep: 0.11
   ref_m_v: Carlsten2022ApJ...933...47C

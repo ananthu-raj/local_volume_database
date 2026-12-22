@@ -17,14 +17,14 @@ name_discovery:
   - Karachentsev2001A&A...366..428K
   - Nilson1974UppOR...5....0N
 m_v:
-  apparent_magnitude_v: 14.55
+  apparent_magnitude_v: 14.89
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C
 structure:
-  rhalf: 30.82
-  rhalf_em: 1.58
-  rhalf_ep: 1.58
+  rhalf: 26.34
+  rhalf_em: 1.35
+  rhalf_ep: 1.35
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C

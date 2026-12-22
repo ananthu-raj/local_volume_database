@@ -12,7 +12,7 @@ name_discovery:
   ref_discovery:
   - Carlsten2022ApJ...933...47C
 structure:
-  rhalf: 5.1
+  rhalf: 5.6
   rhalf_em: 0.3
   rhalf_ep: 0.3
   spatial_units: arcsec
@@ -25,7 +25,7 @@ distance:
   distance_measurement_method: sbf
   ref_distance: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 20.49
+  apparent_magnitude_v: 20.27
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C

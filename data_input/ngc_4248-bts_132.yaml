@@ -13,9 +13,9 @@ name_discovery:
   - PGC2832112
   name_lvg: BTS132
 structure:
-  rhalf: 15.47
-  rhalf_em: 2.25
-  rhalf_ep: 2.25
+  rhalf: 15.92
+  rhalf_em: 2.32
+  rhalf_ep: 2.32
   spatial_units: arcsec
   ref_structure: Carlsten2022ApJ...933...47C
 distance:
@@ -25,7 +25,7 @@ distance:
   distance_measurement_method: sbf
   ref_distance: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 17.93
+  apparent_magnitude_v: 17.86
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C

@@ -18,14 +18,14 @@ name_discovery:
   - Ferguson1990AJ....100....1F
   - Karachentsev2004ARep...48..267K
 m_v:
-  apparent_magnitude_v: 18.06
+  apparent_magnitude_v: 18.21
   apparent_magnitude_v_em: 0.11
   apparent_magnitude_v_ep: 0.11
   ref_m_v: Carlsten2022ApJ...933...47C
 structure:
-  rhalf: 9.9
-  rhalf_em: 0.8
-  rhalf_ep: 0.8
+  rhalf: 9.2
+  rhalf_em: 0.7
+  rhalf_ep: 0.7
   ref_structure: Carlsten2022ApJ...933...47C
   spatial_units: arcsec
   spatial_model: sersic

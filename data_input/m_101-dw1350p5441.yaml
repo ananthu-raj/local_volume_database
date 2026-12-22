@@ -13,9 +13,9 @@ name_discovery:
   ref_discovery:
   - Carlsten2022ApJ...933...47C
 structure:
-  rhalf: 23.7
-  rhalf_em: 1.5
-  rhalf_ep: 1.5
+  rhalf: 22.8
+  rhalf_em: 1.4
+  rhalf_ep: 1.4
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C
@@ -25,7 +25,7 @@ distance:
   distance_modulus_ep: 0.18
   ref_distance: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 16.87
+  apparent_magnitude_v: 16.95
   apparent_magnitude_v_em: 0.1
   apparent_magnitude_v_ep: 0.1
   ref_m_v: Carlsten2022ApJ...933...47C

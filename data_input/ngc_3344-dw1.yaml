@@ -16,9 +16,9 @@ name_discovery:
   - Karachentsev2015AstBu..70..379K
   type: dTrans
 structure:
-  rhalf: 7.1
-  rhalf_em: 1.1
-  rhalf_ep: 1.1
+  rhalf: 7.7
+  rhalf_em: 1.2
+  rhalf_ep: 1.2
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C
@@ -28,7 +28,7 @@ distance:
   distance_modulus_ep: 0.40
   ref_distance: Carlsten2022ApJ...933...47C
 m_v:
-  apparent_magnitude_v: 20.70
+  apparent_magnitude_v: 20.53
   apparent_magnitude_v_em: 0.18
   apparent_magnitude_v_ep: 0.18
   ref_m_v: Carlsten2022ApJ...933...47C

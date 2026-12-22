@@ -22,12 +22,12 @@ distance:
   ref_distance: Cohen2018ApJ...868...96C
   distance_measurement_method: trgb
 m_v:
-  apparent_magnitude_v: 16.62
+  apparent_magnitude_v: 16.73
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C
 structure:
-  rhalf: 23.2
+  rhalf: 22.1
   rhalf_em: 1.4
   rhalf_ep: 1.4
   ref_structure: Carlsten2022ApJ...933...47C

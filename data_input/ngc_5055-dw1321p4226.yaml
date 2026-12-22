@@ -13,14 +13,14 @@ name_discovery:
   discovery_year: 2022
   name_lvg: dw1321+4226
 m_v:
-  apparent_magnitude_v: 19.37
+  apparent_magnitude_v: 19.79
   apparent_magnitude_v_em: 0.15
   apparent_magnitude_v_ep: 0.15
   ref_m_v: Carlsten2022ApJ...933...47C
 structure:
-  rhalf: 5.72
-  rhalf_em: 0.72
-  rhalf_ep: 0.72
+  rhalf: 4.71
+  rhalf_em: 0.59
+  rhalf_ep: 0.59
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C

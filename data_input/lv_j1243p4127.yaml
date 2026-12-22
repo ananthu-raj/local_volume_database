@@ -11,9 +11,9 @@ name_discovery:
   other_name:
   - dw1243p4127
 structure:
-  rhalf: 23.0
-  rhalf_em: 1.3
-  rhalf_ep: 1.3
+  rhalf: 26.4
+  rhalf_em: 1.5
+  rhalf_ep: 1.5
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C
@@ -23,7 +23,7 @@ distance:
   distance_modulus_ep: 0.11
   ref_distance: Karachentsev2018ApJ...858...62K
 m_v:
-  apparent_magnitude_v: 16.41
+  apparent_magnitude_v: 16.12
   apparent_magnitude_v_em: 0.09
   apparent_magnitude_v_ep: 0.09
   ref_m_v: Carlsten2022ApJ...933...47C

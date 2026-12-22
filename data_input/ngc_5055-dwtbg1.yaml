@@ -15,14 +15,14 @@ name_discovery:
   - Karachentsev2020Ap.....63....5K
   discovery_year: 2000
 m_v:
-  apparent_magnitude_v: 19.40
+  apparent_magnitude_v: 19.31
   apparent_magnitude_v_em: 0.13
   apparent_magnitude_v_ep: 0.13
   ref_m_v: Carlsten2022ApJ...933...47C
 structure:
-  rhalf: 12.15
-  rhalf_em: 1.31
-  rhalf_ep: 1.31
+  rhalf: 12.68
+  rhalf_em: 1.36
+  rhalf_ep: 1.36
   spatial_units: arcsec
   spatial_model: sersic
   ref_structure: Carlsten2022ApJ...933...47C
