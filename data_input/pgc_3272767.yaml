@@ -1,13 +1,18 @@
 key: pgc_3272767
-table: dwarf_local_field_distant
+table: candidate
 location:
   ra: 193.32
   dec: -5.303611
 name_discovery:
-  confirmed_dwarf: 1
-  confirmed_real: 1
+  confirmed_dwarf: 0
+  confirmed_real: 0
+  false_positive: 2
   name: PGC 3272767
   name_lvg: PGC3272767
+  ref_false_positive:
+  - DESI2025arXiv250314745D
+notes:
+- Background galaxy at z $\sim$ 0.166 from the DESI DR1 spectrum \citep{DESI2025arXiv250314745D}. The earlier velocity was 660 $\pm$ 123 km/s \citep{Karachentsev2013AJ....145..101K}.
 distance:
   distance_modulus: 28.53
   ref_distance: Karachentsev2013AJ....145..101K
@@ -17,7 +22,7 @@ m_v:
   apparent_magnitude_b: 19.34
   ref_m_v: Karachentsev2013AJ....145..101K
 velocity:
-  vlos_systemic: 660
-  vlos_systemic_em: 123
-  vlos_systemic_ep: 123
-  ref_vlos: Karachentsev2013AJ....145..101K
+  vlos_systemic: 49784
+  vlos_systemic_em: 6
+  vlos_systemic_ep: 6
+  ref_vlos: DESI2025arXiv250314745D

@@ -34,8 +34,8 @@ distance:
   ref_distance: Tully2009AJ....138..323T
   distance_measurement_method: trgb
 velocity:
-  vlos_systemic: 269
-  vlos_systemic_em: 17
-  vlos_systemic_ep: 17
-  ref_vlos: Makarov2014A&A...570A..13M
+  vlos_systemic: 131.9
+  vlos_systemic_em: 6
+  vlos_systemic_ep: 6
+  ref_vlos: SDSS2015ApJS..219...12A
 
