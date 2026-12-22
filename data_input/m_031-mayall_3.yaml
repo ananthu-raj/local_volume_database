@@ -27,7 +27,7 @@ m_v:
   mean_ebv: 0.052
   ref_m_v: Huxor2014MNRAS.442.2165H
 velocity:
-  vlos_systemic: -313
-  vlos_systemic_em: 17
-  vlos_systemic_ep: 17
-  ref_vlos: Galleti2006A&A...456..985G
+  vlos_systemic: -349.3
+  vlos_systemic_em: 0.2
+  vlos_systemic_ep: 0.2
+  ref_vlos: Colucci2014ApJ...797..116C
