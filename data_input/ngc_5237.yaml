@@ -27,7 +27,9 @@ velocity:
   vlos_systemic_ep: 4
   ref_vlos: Koribalski2004AJ....128...16K 
 flux_HI:
-  flux_HI:  11.695
+  flux_HI:  12.1
+  flux_HI_em: 2.6
+  flux_HI_ep: 2.6
   vlos_systemic_HI: 361
   vlos_systemic_HI_em: 4
   vlos_systemic_HI_ep: 4

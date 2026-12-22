@@ -40,5 +40,5 @@ velocity:
   vlos_systemic_ep: 3
   ref_vlos: Stierwalt2009AJ....138..338S
 flux_HI:
-  flux_HI: 0.22
+  flux_HI: 0.23
   ref_flux_HI: Stierwalt2009AJ....138..338S

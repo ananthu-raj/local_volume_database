@@ -36,6 +36,6 @@ velocity:
   vlos_systemic: 557
   ref_vlos: Eder2000ApJS..131...47E
 flux_HI:
-  flux_HI: 2.27
+  flux_HI: 2.39
   vlos_systemic_HI: 557
   ref_flux_HI: Eder2000ApJS..131...47E

@@ -36,7 +36,9 @@ velocity:
   vlos_systemic_ep: 2
   ref_vlos: Huchtmeier2009A&A...506..677H
 flux_HI:
-  flux_HI: 0.731
+  flux_HI: 1.0
+  flux_HI_em: 0.16
+  flux_HI_ep: 0.16
   vlos_systemic_HI: 756
   vlos_systemic_HI_em: 2
   vlos_systemic_HI_ep: 2

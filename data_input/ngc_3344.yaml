@@ -28,7 +28,9 @@ velocity:
   vlos_systemic_ep: 1
   ref_vlos: Haynes2011AJ....142..170H
 flux_HI:
-  flux_HI: 122.5
+  flux_HI: 173.44
+  flux_HI_em: 0.13
+  flux_HI_ep: 0.13
   vlos_systemic_HI: 588
   vlos_systemic_HI_em: 1
   vlos_systemic_HI_ep: 1

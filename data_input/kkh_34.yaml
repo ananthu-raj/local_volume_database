@@ -33,5 +33,7 @@ velocity:
   vlos_systemic_ep: 2
   ref_vlos: Begum2008MNRAS.386.1667B
 flux_HI:
-  flux_HI: 1.14
+  flux_HI: 2.1
+  flux_HI_em: 0.2
+  flux_HI_ep: 0.2
   ref_flux_HI: Begum2008MNRAS.386.1667B

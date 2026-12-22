@@ -32,7 +32,7 @@ velocity:
   vlos_systemic_ep: 2
   ref_vlos: Huchtmeier2000A&AS..141..469H
 flux_HI:
-  flux_HI: 3.84
+  flux_HI: 2.66
   vlos_systemic_HI: 361
   vlos_systemic_HI_em: 2
   vlos_systemic_HI_ep: 2

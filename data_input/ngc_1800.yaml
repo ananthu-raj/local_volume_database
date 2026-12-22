@@ -36,5 +36,5 @@ velocity:
   vlos_systemic_ep: 18
   ref_vlos: Doyle2005MNRAS.361...34D
 flux_HI:
-  flux_HI: 8.95
+  flux_HI: 12.3
   ref_flux_HI: Doyle2005MNRAS.361...34D

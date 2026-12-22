@@ -29,5 +29,7 @@ velocity:
   vlos_systemic_ep: 3
   ref_vlos: Koribalski2004AJ....128...16K
 flux_HI:
-  flux_HI: 38.4
+  flux_HI: 58.6
+  flux_HI_em: 5.1
+  flux_HI_ep: 5.1
   ref_flux_HI: Koribalski2004AJ....128...16K
