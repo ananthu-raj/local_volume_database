@@ -30,7 +30,7 @@ m_v:
   apparent_magnitude_v_ep: 0.4
   ref_m_v: Chiboucas2013AJ....146..126C
 structure_sersic:
-  n_sersic: 0.42
+  n_sersic: 0.66
   rad_sersic: 15.3
   spatial_units: arcsec
   ellipticity: 0.05

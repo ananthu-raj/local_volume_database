@@ -62,8 +62,8 @@ structure:
   rhalf_ep: 0.1
 structure_king:
   rcore: 7.97
-  rcore_em: 1.6
-  rcore_ep: 1.6
+  rcore_em: 0.16
+  rcore_ep: 0.16
   ref_structure_king: Munoz2018ApJ...860...66M
   rking: 58.4
   rking_em: 0.98

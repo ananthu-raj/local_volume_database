@@ -43,7 +43,7 @@ flux_HI:
   flux_HI: 3.8
   flux_HI_em: 0.4
   flux_HI_ep: 0.4
-  vlos_systemic_HI: 117
+  vlos_systemic_HI: 116
   vlos_systemic_HI_em: 1.7
   vlos_systemic_HI_ep: 1.7
   ref_flux_HI: Begum2008MNRAS.386.1667B

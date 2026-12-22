@@ -54,9 +54,9 @@ structure:
   ellipticity: 0.05
   ellipticity_em: 0.05
   ellipticity_ep: 0.05
-  position_angle: 78
-  position_angle_em: 20
-  position_angle_ep: 20
+  position_angle: 11
+  position_angle_em: 32
+  position_angle_ep: 32
   ref_structure: Munoz2018ApJ...860...66M
 structure_sersic:
   n_sersic: 2.22

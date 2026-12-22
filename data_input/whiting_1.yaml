@@ -38,7 +38,7 @@ proper_motion:
   pmdec_ep: 0.037
   ref_proper_motion: Libralato2026A&A...709A.140L
 structure:
-  rhalf: 1.06
+  rhalf: 0.64
   rhalf_em: 0.08
   rhalf_ep: 0.08
   spatial_units: arcmin

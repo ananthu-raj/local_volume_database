@@ -45,17 +45,17 @@ proper_motion:
   pmra_pmdec_corr: -0.06
   ref_proper_motion: Vasiliev2021MNRAS.505.5978V
 structure:
-  rhalf: 0.68
-  rhalf_em: 0.15
-  rhalf_ep: 0.15
+  rhalf: 0.42
+  rhalf_em: 0.01
+  rhalf_ep: 0.01
   spatial_units: arcmin
-  spatial_model: plummer
-  ellipticity: 0.08
-  ellipticity_em: 0.16
-  ellipticity_ep: 0.16
-  position_angle: 32
-  position_angle_em: 24
-  position_angle_ep: 24
+  spatial_model: sersic
+  ellipticity: 0.06
+  ellipticity_em: 0.02
+  ellipticity_ep: 0.02
+  position_angle: 67
+  position_angle_em: 9
+  position_angle_ep: 9
   ref_structure: Munoz2018ApJ...860...66M
 structure_sersic:
   n_sersic: 3.2
