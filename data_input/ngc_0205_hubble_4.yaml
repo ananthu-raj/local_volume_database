@@ -27,8 +27,7 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.15
   ref_metallicity_spectroscopic: DaCosta1988ApJ...334..159D
 velocity:
-  vlos_systemic: -302
-  vlos_systemic_em: 1
-  vlos_systemic_ep: 1
-  vlos_sigma: 6.8
-  ref_vlos: Larsen2022A&A...660A..88L 
+  vlos_systemic: -281.5
+  vlos_systemic_em: 13
+  vlos_systemic_ep: 13
+  ref_vlos: Caldwell2011AJ....141...61C

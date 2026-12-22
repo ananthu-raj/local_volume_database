@@ -27,10 +27,10 @@ metallicity_spectroscopic:
   metallicity_spectroscopic_ep: 0.10
   ref_metallicity_spectroscopic: DaCosta1988ApJ...334..159D
 velocity:
-  vlos_systemic: -166
-  vlos_systemic_em: 12
-  vlos_systemic_ep: 12
-  ref_vlos: DaCosta1988ApJ...334..159D
+  vlos_systemic: -247.3
+  vlos_systemic_em: 17
+  vlos_systemic_ep: 17
+  ref_vlos: Caldwell2011AJ....141...61C
 age:
   age: 11
   age_em: 2
