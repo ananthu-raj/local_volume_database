@@ -43,3 +43,8 @@ structure_sersic:
   position_angle: 35.1
   ref_structure_sersic: Chiboucas2009AJ....137.3009C
 
+velocity:
+  vlos_systemic: -186
+  vlos_systemic_em: 44
+  vlos_systemic_ep: 44
+  ref_vlos: Karachentsev2011MNRAS.415L..31K

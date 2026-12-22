@@ -35,3 +35,8 @@ metallicity_isochrone:
   metallicity_isochrone_em: 0.3
   metallicity_isochrone_ep: 0.3
   ref_metallicity_isochrone: Carlin2019ApJ...886..109C
+velocity:
+  vlos_systemic: 213
+  vlos_systemic_em: 25
+  vlos_systemic_ep: 25
+  ref_vlos: Karachentsev2011MNRAS.415L..31K

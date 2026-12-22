@@ -31,3 +31,8 @@ metallicity_isochrone:
   metallicity_isochrone_em: 0.2
   metallicity_isochrone_ep: 0.2
   ref_metallicity_isochrone: Rejkuba2006A&A...448..983R
+velocity:
+  vlos_systemic: 507
+  vlos_systemic_em: 13
+  vlos_systemic_ep: 13
+  ref_vlos: Puzia2008ApJ...674..909P

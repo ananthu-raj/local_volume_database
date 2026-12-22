@@ -48,3 +48,17 @@ structure_sersic:
   ellipticity_em: 0.01
   ellipticity_ep: 0.01
   ref_structure_sersic: Cohen2018ApJ...868...96C
+velocity:
+  vlos_systemic: 636
+  vlos_systemic_em: 2
+  vlos_systemic_ep: 2
+  ref_vlos: Haynes2011AJ....142..170H
+flux_HI:
+  flux_HI: 0.64
+  flux_HI_em: 0.03
+  flux_HI_ep: 0.03
+  vlos_systemic_HI: 636
+  vlos_systemic_HI_em: 2
+  vlos_systemic_HI_ep: 2
+  HI_line_width_50: 38
+  ref_flux_HI: Haynes2011AJ....142..170H
